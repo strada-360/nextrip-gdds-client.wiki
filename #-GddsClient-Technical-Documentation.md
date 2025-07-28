@@ -1,4 +1,4 @@
-# GddsClient Technical Documentation
+
 
 ## Overview
 
