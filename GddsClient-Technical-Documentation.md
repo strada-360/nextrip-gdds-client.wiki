@@ -9,6 +9,8 @@ Source code for client implementations is available at:
 - Java: [GddsClient.java](https://github.com/strada-360/nextrip-gdds-client/blob/main/samples/GddsClient.java)
 - Python: [gdds_client.py](https://github.com/strada-360/nextrip-gdds-client/blob/main/samples/gdds_client.py)
 
+Server URL details and API Keys will be available through the transit agency that subscribes to the GPS Data Distribution System (GDDS).  
+
 ## gRPC Overview
 
 [gRPC](https://grpc.io/) is a high-performance, open-source remote procedure call (RPC) framework developed by Google. It uses Protocol Buffers (Protobuf) for defining service contracts and HTTP/2 for efficient, bidirectional communication. gRPC is ideal for the `GddsClient` and `GddsStreamService` architecture due to its key features:
